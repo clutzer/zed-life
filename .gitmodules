@@ -1,0 +1,6 @@
+[submodule "zed"]
+	path = zed
+	url = git@github.com:clutzer/zed.git
+[submodule "ideas/securing-tool-calls/numbat"]
+	path = ideas/securing-tool-calls/numbat
+	url = https://github.com/perplexityai/numbat.git
